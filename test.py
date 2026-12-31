@@ -1,2 +1,2 @@
 print("Hello Buddydyydydyydydydyydyd")
-print(v7)
+print("v7")
